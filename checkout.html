@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Tas - Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="container">
+    <h2 class="judul">Checkout</h2>
+    <div class="dua-kolom">
+      <form id="formPesan" class="kotak">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" required>
+
+        <label for="hp">Nomor HP</label>
+        <input type="tel" id="hp" placeholder="08xxxxxxxxxx" required>
+
+        <label for="alamat">Alamat Pengiriman</label>
+        <textarea id="alamat" rows="3" required></textarea>
+
+        <label for="metode">Metode Pembayaran</label>
+        <select id="metode">
+          <option>Transfer Bank</option>
+          <option>COD (Bayar di Tempat)</option>
+          <option>E-Wallet</option>
+        </select>
+
+        <p id="pesanError" class="error"></p>
+        <button type="submit" class="btn">Buat Pesanan</button>
+      </form>
+
+      <div class="kotak">
+        <h3>Ringkasan Pesanan</h3>
+        <div id="ringkasanCheckout"></div>
+        <h3 class="total-baris">Total: <span id="totalCheckout"></span></h3>
+      </div>
+    </div>
+  </main>
+
+  <div id="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>

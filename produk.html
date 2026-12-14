@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Tas - Produk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="container">
+    <h2 class="judul">Katalog Produk</h2>
+    <div class="filter">
+      <input type="text" id="cari" placeholder="Cari produk...">
+      <select id="kategori"></select>
+      <select id="urut">
+        <option value="">Urutkan</option>
+        <option value="murah">Harga Termurah</option>
+        <option value="mahal">Harga Termahal</option>
+      </select>
+    </div>
+    <div id="daftarProduk" class="grid"></div>
+  </main>
+
+  <div id="footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
